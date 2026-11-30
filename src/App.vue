@@ -1,9 +1,10 @@
 <template>
-  <div class="min-h-screen bg-gray-900 text-white font-sans">
-    <Home />
-  </div>
+  <HomeView />
 </template>
 
 <script setup>
-import Home from './views/Home.vue'
+import { syncDocumentLocale } from './i18n'
+import HomeView from './views/HomeView.vue'
+
+syncDocumentLocale()
 </script>
