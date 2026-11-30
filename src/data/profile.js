@@ -6,20 +6,44 @@ export const contacts = {
   linkedin: 'https://www.linkedin.com/in/hudson-teles-381a451ab/',
   whatsapp:
     'https://wa.me/5561985559961?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade%20para%20desenvolvedor%20de%20software',
-  resume: '/Hudson_Tecnologia.pdf',
+  resume: '/Hudson_Teles_Curriculo.pdf',
 }
 
 export const hero = {
   eyebrow: 'Desenvolvedor Full Stack · IA aplicada',
   headline:
     'Construo sistemas corporativos em PHP, Python e React — e agentes de IA que funcionam em produção.',
-  facts: ['+4 anos em tecnologia', 'Brasília, DF · Remoto', 'PHP · Python · React'],
+  facts: ['+4 anos em tecnologia', 'Brasília, DF · Remoto', 'Disponível para projetos freelance'],
 }
+
+// icon: key resolved in ServicesSection.vue.
+export const services = [
+  {
+    icon: 'chat',
+    title: 'Assistentes de IA e chatbots',
+    text: 'Agentes com LLM e tool calling (LangGraph, OpenAI API) conectados aos seus sistemas e documentos, com integração ao WhatsApp e ao Chatwoot e transferência para atendimento humano.',
+  },
+  {
+    icon: 'server',
+    title: 'APIs e serviços back-end',
+    text: 'APIs REST e microsserviços em PHP (Symfony, Laravel) e Python (FastAPI), com documentação OpenAPI e testes automatizados.',
+  },
+  {
+    icon: 'refresh',
+    title: 'Modernização de sistemas legados',
+    text: 'Migração gradual de funcionalidades de sistemas PHP legados para serviços modernos, com DDD e arquitetura hexagonal e sem perder regras de negócio.',
+  },
+  {
+    icon: 'grid',
+    title: 'Portais, painéis e aplicações web',
+    text: 'Front-ends em React, Next.js e Vue.js: portais do cliente, painéis administrativos, dashboards e ferramentas internas.',
+  },
+]
 
 export const about = {
   paragraphs: [
     'Sou desenvolvedor Full Stack com mais de 4 anos de experiência em tecnologia, transformando requisitos de negócio em sistemas confiáveis. Já atuei em produtos dos setores financeiro, educacional, contábil, hoteleiro e de saúde, do banco de dados à interface.',
-    'Hoje divido meu tempo entre a modernização de plataformas em PHP, com Symfony e Laravel, e o desenvolvimento de agentes de IA em Python com LangGraph, integrados a WhatsApp e a sistemas internos. Também uso agentes de IA no meu fluxo de desenvolvimento, com revisão, rastreabilidade e controle sobre o que chega à produção.',
+    'Atuo na modernização de plataformas em PHP, com Symfony e Laravel, e como consultor independente de IA aplicada, desenvolvendo assistentes em Python com LangGraph conectados aos sistemas e documentos dos clientes. Também uso agentes de IA no meu fluxo de desenvolvimento, com revisão, rastreabilidade e controle sobre o que chega à produção.',
   ],
   pillars: [
     {
@@ -141,29 +165,37 @@ export const featuredSkills = [
 
 export const experiences = [
   {
-    company: 'Cogmo Technology',
-    role: 'Desenvolvedor Full Stack & IA',
+    company: 'Autônomo',
+    role: 'Consultor de IA Aplicada',
     period: 'Mar 2026 – Atual',
-    location: 'Remoto',
+    location: 'Remoto · Freelance',
     current: true,
-    summary: 'Desenvolvimento de soluções com IA generativa e sistemas web para o setor contábil.',
-    highlights: [
-      'Agentes de IA para atendimento via WhatsApp e Chatwoot, em Python com LangGraph, LangChain e FastAPI: triagem multi-turno, encaminhamento para equipes humanas e ferramentas conectadas aos sistemas internos.',
-      'Portal do cliente com assistente conversacional (React, TypeScript e backend Python/LangGraph com streaming), reunindo documentos fiscais, guias, certidões e visão 360 do cliente.',
-      'Dashboard de qualidade e CSAT com análise por IA e painel de governança de prompts, ferramentas e custos de IA.',
-      'Integrações entre plataformas, com login automático via postMessage e sincronização de contexto, e endpoints no backend Laravel.',
-    ],
-    stack: [
-      'Python',
-      'LangGraph',
-      'LangChain',
-      'FastAPI',
-      'OpenAI API',
-      'React',
-      'TypeScript',
-      'Laravel',
-      'PostgreSQL',
-      'Grafana',
+    summary: 'Consultoria independente em IA generativa e desenvolvimento de sistemas web.',
+    allocations: [
+      {
+        label: 'Cliente',
+        client: 'Cogmo Technology',
+        period: 'Mar 2026 – Atual',
+        summary: 'Soluções com IA generativa e sistemas web para o setor contábil.',
+        highlights: [
+          'Assistente de IA com tool calling em Python, LangGraph e FastAPI: consulta e download de documentos, certidões e notas fiscais, leitura de PDFs, anexos de imagem e áudio e confirmação humana antes de qualquer ação que altere dados.',
+          'Portal do cliente com assistente conversacional (React, TypeScript e backend Python/LangGraph com streaming), reunindo documentos fiscais, guias, certidões e visão 360 do cliente.',
+          'Agente de pré-atendimento integrado ao Chatwoot e ao WhatsApp, com triagem multi-turno e encaminhamento para equipes humanas.',
+          'Dashboard de qualidade e CSAT com análise por IA e painel de governança de prompts, ferramentas e custos de IA.',
+        ],
+        stack: [
+          'Python',
+          'LangGraph',
+          'LangChain',
+          'FastAPI',
+          'OpenAI API',
+          'React',
+          'TypeScript',
+          'Laravel',
+          'PostgreSQL',
+          'Grafana',
+        ],
+      },
     ],
   },
   {

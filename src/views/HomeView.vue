@@ -11,6 +11,7 @@
   <main id="conteudo" class="mx-auto max-w-6xl px-5 md:px-8">
     <HeroSection />
     <AboutMe />
+    <ServicesSection />
     <SkillsSection />
     <ExperienceEducation />
     <ProjectsSection />
@@ -27,6 +28,7 @@ import ExperienceEducation from '@/components/ExperienceEducation.vue'
 import HeroSection from '@/components/HeroSection.vue'
 import MatrixRain from '@/components/MatrixRain.vue'
 import ProjectsSection from '@/components/ProjectsSection.vue'
+import ServicesSection from '@/components/ServicesSection.vue'
 import SiteFooter from '@/components/SiteFooter.vue'
 import SiteHeader from '@/components/SiteHeader.vue'
 import SkillsSection from '@/components/SkillsSection.vue'

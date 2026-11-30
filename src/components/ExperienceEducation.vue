@@ -32,7 +32,8 @@
           >
             <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
               <h4 class="font-semibold text-white">
-                <span class="text-zinc-500">Alocação ·</span> {{ allocation.client }}
+                <span class="text-zinc-500">{{ allocation.label ?? 'Alocação' }} ·</span>
+                {{ allocation.client }}
               </h4>
               <p class="font-mono text-xs text-zinc-400">{{ allocation.period }}</p>
             </div>

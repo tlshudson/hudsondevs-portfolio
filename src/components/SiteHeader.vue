@@ -36,6 +36,7 @@ import { contacts } from '@/data/profile'
 
 const links = [
   { href: '#sobre', label: 'Sobre' },
+  { href: '#servicos', label: 'Serviços' },
   { href: '#stack', label: 'Stack' },
   { href: '#experiencia', label: 'Experiência' },
   { href: '#projetos', label: 'Projetos' },

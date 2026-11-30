@@ -16,7 +16,17 @@ describe('ExperienceEducation', () => {
     expect(employers.some((text) => text.includes('VitruTech'))).toBe(false)
   })
 
-  it('lists Cogmo Technology as a current position', () => {
-    expect(wrapper.find('ol > li h3').text()).toContain('Cogmo Technology')
+  it('shows Cogmo Technology as a freelance client, not as an employer', () => {
+    const freelance = wrapper.find('ol > li')
+    expect(freelance.find('h3').text()).toContain('Autônomo')
+    const clients = freelance.findAll('article h4').map((h4) => h4.text())
+    expect(clients.some((text) => text.includes('Cliente') && text.includes('Cogmo'))).toBe(true)
+    const employers = wrapper.findAll('ol > li h3').map((h3) => h3.text())
+    expect(employers.some((text) => text.includes('Cogmo'))).toBe(false)
+  })
+
+  it('keeps Softtek as a current position', () => {
+    const employers = wrapper.findAll('ol > li h3').map((h3) => h3.text())
+    expect(employers.some((text) => text.includes('Softtek'))).toBe(true)
   })
 })
