@@ -1,14 +1,14 @@
 <template>
   <section id="servicos" class="py-20">
     <SectionHeading
-      eyebrow="Serviços"
-      title="O que posso entregar no seu projeto"
-      description="Atendo projetos freelance e contratos PJ, do escopo à entrega, com comunicação assíncrona e código revisado."
+      :eyebrow="content.ui.services.eyebrow"
+      :title="content.ui.services.title"
+      :description="content.ui.services.description"
     />
 
     <ul class="grid gap-4 md:grid-cols-2">
       <li
-        v-for="service in services"
+        v-for="service in content.services"
         :key="service.title"
         class="rounded-xl border border-white/10 bg-surface/80 p-6 transition-colors hover:border-indigo-300/30"
       >
@@ -19,12 +19,12 @@
     </ul>
 
     <a
-      :href="contacts.whatsapp"
+      :href="whatsappUrl(content.whatsappMessage)"
       target="_blank"
       rel="noopener noreferrer"
       class="mt-8 inline-flex items-center gap-1.5 text-sm text-zinc-400 transition-colors hover:text-white"
     >
-      Conte sobre o seu projeto pelo WhatsApp
+      {{ content.ui.services.cta }}
       <ArrowUpRightIcon class="h-4 w-4" />
     </a>
   </section>
@@ -40,7 +40,10 @@ import {
 } from '@heroicons/vue/24/outline'
 
 import SectionHeading from '@/components/SectionHeading.vue'
-import { contacts, services } from '@/data/profile'
+import { whatsappUrl } from '@/data/profile'
+import { useContent } from '@/i18n'
+
+const content = useContent()
 
 const icons = {
   chat: ChatBubbleLeftRightIcon,

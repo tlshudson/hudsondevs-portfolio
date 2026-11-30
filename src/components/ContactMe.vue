@@ -1,9 +1,9 @@
 <template>
   <section id="contato" class="py-20">
     <SectionHeading
-      eyebrow="Contato"
-      title="Vamos conversar"
-      description="Tem um projeto, uma vaga ou uma dúvida sobre algo que desenvolvi? Envie uma mensagem pelo formulário ou fale comigo diretamente."
+      :eyebrow="content.ui.contact.eyebrow"
+      :title="content.ui.contact.title"
+      :description="content.ui.contact.description"
     />
 
     <div class="grid gap-10 md:grid-cols-[1fr_1.6fr]">
@@ -31,7 +31,7 @@
       <form class="space-y-4" novalidate @submit.prevent="handleSubmit">
         <div class="grid gap-4 sm:grid-cols-2">
           <div>
-            <label for="contact-name" :class="labelClass">Nome</label>
+            <label for="contact-name" :class="labelClass">{{ content.ui.contact.name }}</label>
             <input
               id="contact-name"
               v-model.trim="form.name"
@@ -43,7 +43,7 @@
             />
           </div>
           <div>
-            <label for="contact-email" :class="labelClass">E-mail</label>
+            <label for="contact-email" :class="labelClass">{{ content.ui.contact.email }}</label>
             <input
               id="contact-email"
               v-model.trim="form.email"
@@ -56,7 +56,7 @@
           </div>
         </div>
         <div>
-          <label for="contact-title" :class="labelClass">Assunto</label>
+          <label for="contact-title" :class="labelClass">{{ content.ui.contact.subject }}</label>
           <input
             id="contact-title"
             v-model.trim="form.title"
@@ -67,7 +67,7 @@
           />
         </div>
         <div>
-          <label for="contact-message" :class="labelClass">Mensagem</label>
+          <label for="contact-message" :class="labelClass">{{ content.ui.contact.message }}</label>
           <textarea
             id="contact-message"
             v-model.trim="form.message"
@@ -84,7 +84,7 @@
             :disabled="status === 'sending'"
             class="rounded-lg bg-indigo-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-400 active:scale-[0.98] disabled:cursor-wait disabled:opacity-60"
           >
-            {{ status === 'sending' ? 'Enviando…' : 'Enviar mensagem' }}
+            {{ status === 'sending' ? content.ui.contact.sending : content.ui.contact.send }}
           </button>
           <p v-if="feedback" role="status" class="text-sm" :class="feedback.tone">
             {{ feedback.text }}
@@ -103,7 +103,8 @@ import { EnvelopeIcon } from '@heroicons/vue/24/outline'
 
 import BrandIcon from '@/components/BrandIcon.vue'
 import SectionHeading from '@/components/SectionHeading.vue'
-import { contacts } from '@/data/profile'
+import { contacts, whatsappUrl } from '@/data/profile'
+import { useContent } from '@/i18n'
 
 const EMAILJS_SERVICE_ID = 'service_2pdfhgh'
 const EMAILJS_TEMPLATE_ID = 'template_u6r26gj'
@@ -114,7 +115,9 @@ const labelClass = 'mb-1.5 block text-sm text-zinc-300'
 const fieldClass =
   'w-full rounded-lg border border-white/10 bg-ink/80 px-3 py-2.5 text-white placeholder-zinc-500 transition-colors focus:border-indigo-300/60 focus:outline-none'
 
-const channels = [
+const content = useContent()
+
+const channels = computed(() => [
   {
     label: 'E-mail',
     value: contacts.email,
@@ -141,38 +144,37 @@ const channels = [
   },
   {
     label: 'WhatsApp',
-    value: 'Conversar agora',
-    href: contacts.whatsapp,
+    value: content.value.ui.contact.whatsappValue,
+    href: whatsappUrl(content.value.whatsappMessage),
     icon: BrandIcon,
     props: { name: 'whatsapp' },
     external: true,
   },
-]
+])
 
 const form = reactive({ name: '', email: '', title: '', message: '' })
 const status = ref('idle')
 const validationError = ref('')
 
 const feedback = computed(() => {
-  if (validationError.value) return { text: validationError.value, tone: 'text-amber-300' }
-  if (status.value === 'success')
-    return { text: 'Mensagem enviada. Respondo assim que possível.', tone: 'text-emerald-300' }
+  const messages = content.value.ui.contact
+  // Stores a message key so the text follows a language switch.
+  if (validationError.value)
+    return { text: messages[validationError.value], tone: 'text-amber-300' }
+  if (status.value === 'success') return { text: messages.success, tone: 'text-emerald-300' }
   if (status.value === 'error')
-    return {
-      text: `Não consegui enviar agora. Tente novamente ou escreva para ${contacts.email}.`,
-      tone: 'text-red-300',
-    }
+    return { text: messages.failure(contacts.email), tone: 'text-red-300' }
   return null
 })
 
 async function handleSubmit() {
   validationError.value = ''
   if (!form.name || !form.title || !form.message) {
-    validationError.value = 'Preencha todos os campos.'
+    validationError.value = 'missingFields'
     return
   }
   if (!EMAIL_PATTERN.test(form.email)) {
-    validationError.value = 'Informe um e-mail válido.'
+    validationError.value = 'invalidEmail'
     return
   }
 

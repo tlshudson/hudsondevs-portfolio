@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest'
 import { mount } from '@vue/test-utils'
 
 import SkillsSection from '../SkillsSection.vue'
-import { featuredSkills, skillGroups } from '@/data/profile'
+import { skillGroups } from '@/data/content/pt'
+import { featuredSkills } from '@/data/profile'
 
 describe('SkillsSection', () => {
   const wrapper = mount(SkillsSection)

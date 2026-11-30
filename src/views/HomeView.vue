@@ -3,7 +3,7 @@
     href="#conteudo"
     class="sr-only z-30 rounded-lg bg-indigo-500 px-4 py-2 text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
   >
-    Pular para o conteúdo
+    {{ content.ui.skipToContent }}
   </a>
   <MatrixRain />
   <SiteHeader />
@@ -32,4 +32,7 @@ import ServicesSection from '@/components/ServicesSection.vue'
 import SiteFooter from '@/components/SiteFooter.vue'
 import SiteHeader from '@/components/SiteHeader.vue'
 import SkillsSection from '@/components/SkillsSection.vue'
+import { useContent } from '@/i18n'
+
+const content = useContent()
 </script>

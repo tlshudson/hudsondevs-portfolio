@@ -5,13 +5,16 @@
       <span>{{ highlight }}</span>
     </li>
   </ul>
-  <ul v-if="stack.length" class="mt-4 flex flex-wrap gap-1.5" aria-label="Tecnologias">
+  <ul v-if="stack.length" class="mt-4 flex flex-wrap gap-1.5" :aria-label="content.ui.technologies">
     <TechChip v-for="tech in stack" :key="tech">{{ tech }}</TechChip>
   </ul>
 </template>
 
 <script setup>
 import TechChip from '@/components/TechChip.vue'
+import { useContent } from '@/i18n'
+
+const content = useContent()
 
 defineProps({
   highlights: { type: Array, required: true },
