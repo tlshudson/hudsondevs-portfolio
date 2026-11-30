@@ -3,7 +3,7 @@
 export const contacts = {
   email: 'hudsonteles00@gmail.com',
   github: 'https://github.com/tlshudson',
-  linkedin: 'https://www.linkedin.com/in/hudson-teles-381a451ab/',
+  linkedin: 'https://www.linkedin.com/in/hudson-t-381a451ab/',
   whatsappNumber: '5561985559961',
 }
 
