@@ -77,7 +77,7 @@ export const hero = {
   eyebrow: 'AI Engineer · Full Stack',
   headline:
     'I turn business processes into software: systems architecture, applications in PHP, Python and React, and AI solutions — from conversational agents to computer vision — ready for production.',
-  facts: ['4+ years in technology', 'Brasília, Brazil · Remote', 'Open to new projects'],
+  facts: ['4+ years in technology', 'Brasília, Brazil · Remote', 'Open to new opportunities'],
 }
 
 // icon: key resolved in ServicesSection.vue.
@@ -107,7 +107,7 @@ export const services = [
 export const about = {
   paragraphs: [
     'I am a Full Stack Developer with 4+ years in technology, turning business requirements into reliable systems. I have worked on products in finance, education, accounting, hospitality and healthcare, from the database to the interface.',
-    'I modernize PHP platforms with Symfony and Laravel, and I work as an independent AI engineer, currently on computer vision and 3D visualization projects for industrial inspection, after building LangGraph assistants connected to an accounting firm’s systems. I also use AI agents in my development workflow, with review, traceability and control over what reaches production.',
+    'Today I work as a freelance AI engineer on computer vision and 3D visualization projects for industrial inspection, after building LangGraph assistants connected to an accounting firm’s systems. Before that, I modernized financial platforms in PHP with Symfony and Laravel. I also use AI agents in my development workflow, with review, traceability and control over what reaches production.',
   ],
   pillars: [
     {
@@ -282,14 +282,13 @@ export const experiences = [
   {
     company: 'Softtek',
     role: 'Full Stack Developer',
-    period: 'Sep 2025 – Present',
+    period: 'Sep 2025 – Dec 2026',
     location: 'Remote',
-    current: true,
     summary: 'Software consultancy, allocated to client projects.',
     allocations: [
       {
         client: 'VitruTech · Vitru Educação',
-        period: 'Jun 2026 – Present',
+        period: 'Jun 2026 – Dec 2026',
         summary:
           'Modernizing the financial and commercial platform by migrating features from a legacy PHP academic ERP to microservices.',
         highlights: [
