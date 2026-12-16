@@ -25,7 +25,7 @@ describe('ExperienceEducation', () => {
     expect(employers.some((text) => text.includes('Cogmo'))).toBe(false)
   })
 
-  it('keeps Softtek as a current position', () => {
+  it('lists Softtek with its client allocations', () => {
     const employers = wrapper.findAll('ol > li h3').map((h3) => h3.text())
     expect(employers.some((text) => text.includes('Softtek'))).toBe(true)
   })

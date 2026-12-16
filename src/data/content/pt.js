@@ -77,7 +77,7 @@ export const hero = {
   eyebrow: 'Engenheiro de IA · Full Stack',
   headline:
     'Transformo processos de negócio em software: arquitetura de sistemas, aplicações em PHP, Python e React e soluções de IA — de agentes conversacionais à visão computacional — prontas para produção.',
-  facts: ['+4 anos em tecnologia', 'Brasília, DF · Remoto', 'Aberto a novos projetos'],
+  facts: ['+4 anos em tecnologia', 'Brasília, DF · Remoto', 'Disponível para novas oportunidades'],
 }
 
 // icon: key resolved in ServicesSection.vue.
@@ -107,7 +107,7 @@ export const services = [
 export const about = {
   paragraphs: [
     'Sou desenvolvedor Full Stack com mais de 4 anos de experiência em tecnologia, transformando requisitos de negócio em sistemas confiáveis. Já atuei em produtos dos setores financeiro, educacional, contábil, hoteleiro e de saúde, do banco de dados à interface.',
-    'Atuo na modernização de plataformas em PHP, com Symfony e Laravel, e como engenheiro de IA independente, hoje em projetos de visão computacional e visualização 3D para inspeção industrial, depois de desenvolver assistentes com LangGraph conectados aos sistemas de um escritório contábil. Também uso agentes de IA no meu fluxo de desenvolvimento, com revisão, rastreabilidade e controle sobre o que chega à produção.',
+    'Hoje trabalho como engenheiro de IA freelancer, em projetos de visão computacional e visualização 3D para inspeção industrial, depois de desenvolver assistentes com LangGraph conectados aos sistemas de um escritório contábil. Antes, modernizei plataformas financeiras em PHP com Symfony e Laravel. Também uso agentes de IA no meu fluxo de desenvolvimento, com revisão, rastreabilidade e controle sobre o que chega à produção.',
   ],
   pillars: [
     {
@@ -283,14 +283,13 @@ export const experiences = [
   {
     company: 'Softtek',
     role: 'Desenvolvedor Full Stack',
-    period: 'Set 2025 – Atual',
+    period: 'Set 2025 – Dez 2026',
     location: 'Remoto',
-    current: true,
     summary: 'Consultoria de software, com alocação em projetos de clientes.',
     allocations: [
       {
         client: 'VitruTech · Vitru Educação',
-        period: 'Jun 2026 – Atual',
+        period: 'Jun 2026 – Dez 2026',
         summary:
           'Modernização da plataforma financeira e comercial, migrando funcionalidades de um ERP acadêmico legado em PHP para microsserviços.',
         highlights: [
