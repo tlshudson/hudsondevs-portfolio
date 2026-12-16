@@ -2,9 +2,9 @@
 
 export const meta = {
   htmlLang: 'pt-BR',
-  title: 'Hudson Teles | Engenheiro de IA e Desenvolvedor Full Stack',
+  title: 'Hudson Teles | Desenvolvedor Full Stack · Arquitetura de Sistemas · IA Aplicada',
   description:
-    'Hudson Teles, engenheiro de IA e desenvolvedor Full Stack: arquitetura de sistemas, PHP (Symfony, Laravel), Python, React, agentes LLM e visão computacional.',
+    'Hudson Teles, desenvolvedor Full Stack com foco em arquitetura de sistemas: PHP (Symfony, Laravel), Python, React (Next.js), modernização de legado, agentes LLM e visão computacional.',
 }
 
 export const resume = '/Hudson_Teles_Curriculo.pdf'
@@ -47,7 +47,7 @@ export const ui = {
     eyebrow: 'Projetos',
     title: 'Projetos em destaque',
     description:
-      'Projetos profissionais em que fui autor principal ou coautor. O código pertence aos clientes; por isso apresento o problema, a solução e a minha atuação, sem dados confidenciais.',
+      'Projetos profissionais de que participei, com a minha atuação em cada um. O código pertence aos clientes; por isso apresento o problema, a solução e a minha atuação, sem dados confidenciais.',
     role: 'Minha atuação',
     highlights: 'Destaques técnicos',
     viewCode: 'Ver código no GitHub',
@@ -74,53 +74,53 @@ export const ui = {
 }
 
 export const hero = {
-  eyebrow: 'Engenheiro de IA · Full Stack',
+  eyebrow: 'Full Stack · Arquitetura de Sistemas · IA Aplicada',
   headline:
-    'Transformo processos de negócio em software: arquitetura de sistemas, aplicações em PHP, Python e React e soluções de IA — de agentes conversacionais à visão computacional — prontas para produção.',
+    'Transformo processos de negócio em software pronto para produção: sistemas bem arquitetados em PHP, Python e React, modernização de legado sem perder regras de negócio e IA aplicada onde ela gera resultado.',
   facts: ['+4 anos em tecnologia', 'Brasília, DF · Remoto', 'Disponível para novas oportunidades'],
 }
 
 // icon: key resolved in ServicesSection.vue.
 export const services = [
   {
-    icon: 'chat',
-    title: 'Assistentes de IA e chatbots',
-    text: 'Agentes com LLM e tool calling (LangGraph, OpenAI API) conectados aos seus sistemas e documentos, com integração ao WhatsApp e ao Chatwoot e transferência para atendimento humano.',
-  },
-  {
     icon: 'server',
-    title: 'APIs e serviços back-end',
-    text: 'APIs REST e microsserviços em PHP (Symfony, Laravel) e Python (FastAPI), com documentação OpenAPI e testes automatizados.',
+    title: 'APIs e arquitetura back-end',
+    text: 'APIs REST e microsserviços em PHP (Symfony, Laravel) e Python (FastAPI), com DDD, CQRS, arquitetura hexagonal, documentação OpenAPI e testes automatizados.',
   },
   {
     icon: 'refresh',
     title: 'Modernização de sistemas legados',
-    text: 'Migração gradual de funcionalidades de sistemas PHP legados para serviços modernos, com DDD e arquitetura hexagonal e sem perder regras de negócio.',
+    text: 'Migração gradual de funcionalidades de sistemas PHP legados para serviços modernos, com ativação por etapa, retorno seguro à versão anterior e sem perder regras de negócio.',
   },
   {
     icon: 'grid',
     title: 'Portais, painéis e aplicações web',
     text: 'Front-ends em React, Next.js e Vue.js: portais do cliente, painéis administrativos, dashboards e ferramentas internas.',
   },
+  {
+    icon: 'chat',
+    title: 'IA aplicada ao seu sistema',
+    text: 'Agentes com LLM e tool calling (LangGraph, OpenAI API) conectados aos seus sistemas e ao WhatsApp, e visão computacional (SAM, PyTorch) para busca e análise de imagens.',
+  },
 ]
 
 export const about = {
   paragraphs: [
-    'Sou desenvolvedor Full Stack com mais de 4 anos de experiência em tecnologia, transformando requisitos de negócio em sistemas confiáveis. Já atuei em produtos dos setores financeiro, educacional, contábil, hoteleiro e de saúde, do banco de dados à interface.',
-    'Hoje trabalho como engenheiro de IA freelancer, em projetos de visão computacional e visualização 3D para inspeção industrial, depois de desenvolver assistentes com LangGraph conectados aos sistemas de um escritório contábil. Antes, modernizei plataformas financeiras em PHP com Symfony e Laravel. Também uso agentes de IA no meu fluxo de desenvolvimento, com revisão, rastreabilidade e controle sobre o que chega à produção.',
+    'Sou desenvolvedor Full Stack com mais de 4 anos de experiência em tecnologia e foco em arquitetura de sistemas: transformo requisitos de negócio em sistemas confiáveis, do banco de dados à interface. Já atuei em produtos dos setores financeiro, educacional, contábil, hoteleiro, de saúde e de inspeção industrial.',
+    'Atuei na modernização da plataforma financeira de um grande grupo de ensino superior, migrando funcionalidades de um ERP legado em PHP para microsserviços em Symfony com DDD, CQRS e arquitetura hexagonal. Hoje, como freelancer, levo IA aplicada a sistemas reais: assistentes com LangGraph conectados aos sistemas de um escritório contábil e visão computacional e visualização 3D para inspeção industrial. Também uso agentes de IA no meu fluxo de desenvolvimento, com revisão, rastreabilidade e controle sobre o que chega à produção.',
   ],
   pillars: [
     {
-      title: 'Back-end',
+      title: 'Back-end e arquitetura',
       text: 'PHP (Symfony, Laravel), Python (FastAPI) e Node.js. APIs REST, microsserviços, DDD, CQRS e arquitetura hexagonal.',
-    },
-    {
-      title: 'IA aplicada',
-      text: 'Agentes com LangGraph e LangChain, tool calling e API da OpenAI; visão computacional com SAM, OWLv2 e PyTorch, com avaliação reprodutível.',
     },
     {
       title: 'Front-end',
       text: 'React, Next.js, TypeScript e Vue.js, com Tailwind CSS e foco em interfaces claras e responsivas.',
+    },
+    {
+      title: 'IA aplicada',
+      text: 'Agentes com LangGraph e LangChain, tool calling e API da OpenAI; visão computacional com SAM, OWLv2 e PyTorch, com avaliação reprodutível.',
     },
     {
       title: 'Dados e Cloud',
@@ -155,6 +155,20 @@ export const skillGroups = [
       'APIs REST',
       'OpenAPI / Swagger',
       'JWT e OAuth2',
+    ],
+  },
+  {
+    title: 'Arquitetura e práticas',
+    items: [
+      'DDD',
+      'CQRS',
+      'Arquitetura hexagonal',
+      'Microsserviços',
+      'Design Patterns',
+      'Testes automatizados',
+      'Scrum e Kanban',
+      'Jira',
+      'WordPress',
     ],
   },
   {
@@ -204,31 +218,17 @@ export const skillGroups = [
       'Grafana',
     ],
   },
-  {
-    title: 'Arquitetura e práticas',
-    items: [
-      'DDD',
-      'CQRS',
-      'Arquitetura hexagonal',
-      'Microsserviços',
-      'Design Patterns',
-      'Testes automatizados',
-      'Scrum e Kanban',
-      'Jira',
-      'WordPress',
-    ],
-  },
 ]
 
 export const experiences = [
   {
     company: 'Autônomo',
-    role: 'Engenheiro de IA',
+    role: 'Desenvolvedor Full Stack e IA Aplicada',
     period: 'Mar 2026 – Atual',
     location: 'Remoto · Freelance',
     current: true,
     summary:
-      'Consultoria independente em IA aplicada, visão computacional e desenvolvimento de sistemas.',
+      'Consultoria independente em desenvolvimento de sistemas, IA aplicada e visão computacional.',
     allocations: [
       {
         label: 'Cliente',
@@ -378,6 +378,21 @@ export const education = [
 
 export const projects = [
   {
+    title: 'Modernização da plataforma financeira de um grupo educacional',
+    sector: 'Ensino superior · Modernização de legado',
+    description:
+      'Migração gradual das funcionalidades financeiras e comerciais de um ERP acadêmico legado em PHP para um microsserviço em Symfony. Cada tela legada passa a consumir a nova API e é ativada por parâmetro, com retorno imediato à versão anterior quando necessário.',
+    role: 'Desenvolvedor no time de modernização: APIs do microsserviço, integração das telas legadas e controle de ativação por tela.',
+    highlights: [
+      'DDD, CQRS e arquitetura hexagonal em PHP 8.4 e Symfony 8',
+      'Fronteiras entre camadas verificadas com Deptrac',
+      'Ativação por tela com retorno imediato ao legado',
+      'Tela legada preservada integralmente durante a transição',
+      'Qualidade com PHPStan, PHPUnit e code review',
+    ],
+    stack: ['PHP', 'Symfony', 'Doctrine ORM', 'Oracle Database', 'OpenAPI', 'Docker'],
+  },
+  {
     title: 'Portal do cliente com assistente de IA',
     sector: 'Setor contábil · IA generativa',
     description:
@@ -406,19 +421,5 @@ export const projects = [
       'API Fastify e cliente React Three Fiber',
     ],
     stack: ['Python', 'PyTorch', 'SAM 3', 'OpenCV', 'TypeScript', 'React', 'three.js', 'Fastify'],
-  },
-  {
-    title: 'Fotos de inspeção ligadas ao modelo CAD 3D',
-    sector: 'Indústria offshore · Visualização 3D',
-    description:
-      'Visualizador que liga as fotos de inspeção ao modelo CAD 3D da unidade: ao escolher um equipamento ou uma foto, o modelo destaca o item correspondente e mostra de onde a foto foi tirada.',
-    role: 'Autor principal: visualizador, servidor de dados e testes de ponta a ponta.',
-    highlights: [
-      'Modelo CAD 3D no navegador (Cognite Reveal)',
-      'Grafo de equipamentos com Cytoscape.js',
-      'Índice de oclusão calculado em Web Worker',
-      'Testes de ponta a ponta com Playwright',
-    ],
-    stack: ['TypeScript', 'three.js', 'Cognite Reveal', 'Cytoscape.js', 'Node.js', 'Playwright'],
   },
 ]
